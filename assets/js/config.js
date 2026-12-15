@@ -6,23 +6,24 @@
 
 window.INVITATION_CONFIG = {
   site: {
-    title: "Aiza & Irfan — Nikah Invitation",
+    title: "Imran & Muskan — Nikah & Valima Invitation",
     description:
-      "You are warmly invited to celebrate the Nikah of Aiza Fathima and Irfan Qureshi.",
+      "You are warmly invited to celebrate the Nikah & Valima of Syed Imran and Muskan Taj.",
   },
 
   couple: {
-    brideInitial: "R",
-    groomInitial: "Z",
+    brideInitial: "M",
+    groomInitial: "S",
     bride: {
-      name: "Aiza Fathima",
+      name: "Muskan Taj",
       relation: "Daughter of",
-      parents: "Mushtaq Ahmed & Shabana Banu",
+      parents: "Late Janab Mahaboob Saheb",
     },
     groom: {
-      name: "Irfan Qureshi",
+      name: "Syed Imran",
+      shortName: "Imran",
       relation: "Son of",
-      parents: "Abdul Majeed & Rehana Begum",
+      parents: "Mr. & Mrs. Iliyaz",
     },
   },
 
@@ -48,10 +49,10 @@ window.INVITATION_CONFIG = {
 
   wedding: {
     // Use a valid ISO date with the local UTC offset for an accurate countdown.
-    isoDate: "2027-01-17T19:00:00+05:30",
-    date: "January 17, 2027",
-    day: "Sunday",
-    time: "07:00 PM",
+    isoDate: "2027-01-15T16:30:00+05:30",
+    date: "January 15, 2027",
+    day: "Friday",
+    time: "After Asar",
     timezone: "IST",
   },
 
@@ -84,32 +85,32 @@ window.INVITATION_CONFIG = {
 
   program: [
     {
-      time: "06:30 PM",
+      time: "Before Asar",
       title: "Guest Arrival",
       note: "",
     },
     {
-      time: "07:00 PM",
+      time: "After Asar",
       title: "Nikah Ceremony",
       note: "Solemnisation & duas",
     },
     {
-      time: "07:30 PM",
+      time: "After Nikah",
       title: "Blessings",
       note: "Family greetings & photographs",
     },
     {
       time: "08:00 PM",
       title: "Dinner",
-      note: "A feast shared with love",
+      note: "Valima — a feast shared with love",
     },
   ],
 
   venue: {
-    name: "Zafran Palace",
+    name: "CMA Palace Convention & Wedding Hall",
     address:
-      "Tolichowki Main Rd, Hyderabad",
-    mapUrl: "https://www.google.com/maps/search/?api=1&query=Tolichowki+Hyderabad+Telangana",
+      "R.K. Hegde Nagar Main Road, Chokkannahalli, Bangalore - 560064",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=CMA+Palace+Convention+and+Wedding+Hall+R.K.+Hegde+Nagar+Main+Road+Chokkannahalli+Bangalore+560064",
   },
 
 dressCode: {
@@ -127,31 +128,17 @@ dressCode: {
 
   preWeddingEvents: [
     {
-      name: "Mehendi",
-      date: "January 14",
-      time: "4:00 PM",
-      location: "Bride’s Residence",
-      mapLink: "https://www.google.com/maps/search/?api=1&query=Mehdipatnam+Hyderabad+Telangana",
-    },
-    {
-      name: "Qawwali Evening",
-      date: "January 16",
-      time: "7:00 PM",
-      location: "Groom's Residence",
-      mapLink: "https://www.google.com/maps/search/?api=1&query=Mehdipatnam+Hyderabad+Telangana",
-    },
-    {
-      name: "Walima",
-      date: "January 18",
-      time: "7:30 PM",
-      location: "Gulmohar Lawns, Hyderabad",
-      mapLink: "https://www.google.com/maps/search/?api=1&query=Gandipet+Hyderabad+Telangana",
+      name: "Valima",
+      date: "January 15",
+      time: "8:00 PM",
+      location: "CMA Palace Convention & Wedding Hall, Bangalore",
+      mapLink: "https://www.google.com/maps/search/?api=1&query=CMA+Palace+Convention+and+Wedding+Hall+R.K.+Hegde+Nagar+Main+Road+Chokkannahalli+Bangalore+560064",
     },
   ],
 
   rsvp: {
-    deadline: "Kindly respond by December 20, 2026",
-    contact: "For assistance, call +91 80759 88090",
+    deadline: "Kindly respond at your earliest convenience",
+    contact: "For assistance, call +91 96329 93257 (Groom) or +91 78922 34619 (Bride)",
     fields: {
       name: "Your full name",
       email: "Email address",

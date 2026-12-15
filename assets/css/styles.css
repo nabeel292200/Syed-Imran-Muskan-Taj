@@ -2190,7 +2190,7 @@ textarea:focus-visible {
   z-index: 3;
 }
 
-/* January 17, 2027 */
+/* January 15, 2027 */
 
 .date-main {
   color: var(--plum);
@@ -2202,7 +2202,7 @@ textarea:focus-visible {
   margin: 0 0 8px;
 }
 
-/* Sunday */
+/* Friday */
 
 .date-day {
   color: var(--plum);

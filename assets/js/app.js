@@ -49,11 +49,11 @@ document.addEventListener("dragstart", (event) => {
 
   function setCoupleNames(element) {
     element.replaceChildren(
-      document.createTextNode(config.couple.bride.name.split(" ")[0]),
+      document.createTextNode(config.couple.groom.shortName || config.couple.groom.name.split(" ")[0]),
       document.createTextNode(" "),
       createElement("span", "", "&"),
       document.createTextNode(" "),
-      document.createTextNode(config.couple.groom.name.split(" ")[0]),
+      document.createTextNode(config.couple.bride.shortName || config.couple.bride.name.split(" ")[0]),
     );
   }
 
