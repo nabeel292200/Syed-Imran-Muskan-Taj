@@ -31,7 +31,7 @@ window.INVITATION_CONFIG = {
     bismillah: "﷽",
     bismillahTranslation:
       "",
-    welcomeLine: "We request the honour of your\npresence at the Nikah of",
+    welcomeLine: "We request the honour of your\npresence at the Valima of",
     invitation:
       "",
     heroClosing:
@@ -49,10 +49,10 @@ window.INVITATION_CONFIG = {
 
   wedding: {
     // Use a valid ISO date with the local UTC offset for an accurate countdown.
-    isoDate: "2027-01-15T16:30:00+05:30",
+    isoDate: "2027-01-15T20:00:00+05:30",
     date: "January 15, 2027",
     day: "Friday",
-    time: "After Asar",
+    time: "8:00 PM",
     timezone: "IST",
   },
 
@@ -90,9 +90,9 @@ window.INVITATION_CONFIG = {
       note: "",
     },
     {
-      time: "After Asar",
+      time: "At Asar",
       title: "Nikah Ceremony",
-      note: "Solemnisation & duas",
+      note: "Solemnisation & duas · Close family only",
     },
     {
       time: "After Nikah",
@@ -101,8 +101,9 @@ window.INVITATION_CONFIG = {
     },
     {
       time: "08:00 PM",
-      title: "Dinner",
-      note: "Valima — a feast shared with love",
+      title: "Valima Dinner",
+      note: "All guests are warmly invited · A feast shared with love",
+      featured: true,
     },
   ],
 

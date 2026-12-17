@@ -108,7 +108,7 @@ Object.entries(config.theme).forEach(([name, value]) => {
     const timeline = select("#programTimeline");
 
     config.program.forEach((item, index) => {
-      const article = createElement("article");
+      const article = createElement("article", item.featured ? "featured" : "");
       const number = createElement(
         "span",
         "timeline-index",
